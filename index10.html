@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign in page</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: cursive;
+           background: linear-gradient(135deg, #025dd3 50%, #e3e3e3 100%);
+            font-family: Arial, sans-serif; linear-gradient(45deg, pink, rgb(131, 223, 223));
+        }
+        
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: linear-gradient(90deg, rgb(242, 23, 60), rgb(9, 222, 222));
+            padding: 10px 20px;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size:20px;
+        }
+        .navlinks {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+        .btn button {
+            margin-left: 10px;
+            padding: 8px 16px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 4px;
+            background-color: #4CAF50;
+            color: white;
+            
+        }
+        .container {
+            width: 100%;
+            background: linear-gradient(90deg, #025dd3 50%, #f1ecec 100%);
+            font-family: Arial, sans-serif;
+            display: flex; height: 100vh;
+            align-items: center;
+            justify-content: center;
+        }
+        form{
+            width: 100%;
+            font-size: 20px;
+            border: 2px solid black;
+            padding: 20px;
+            border-radius: 12px;
+            background: linear-gradient(90deg, rgb(177, 25, 25), rgb(123, 246, 246));
+
+        }
+            
+            
+        
+        </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="http://www.facebook.com"><img src="https://devantitsolutions.com/public/storage/service-subcategories/June2024/GlWOT0N437Rgdw9PK99H.jpg" alt="logo" style="width: 100px; height: 60px;">
+        <!--<ul class="navlinks">
+            <li><a href="index6.html">Home</a></li>
+            <li><a href="index7.html">contact us</a></li>
+            <li><a href="index8.html">about us</a></li>
+            <li><a href="index9.html">services</a></li>
+        </ul>-->
+        <div class="btn">
+            <button><a href="index 11.html" title="Go to Login page">Login</a></button>
+            <button><a href="index10.html" title="Go to Sign in page">Sign in</a></button>
+            </div> 
+        </nav>
+            <div class="container">
+                <div class="form">
+                    <form>
+                        <h1>sign in</h1><br>
+                            <label for=""> first name</label>
+                            <br>
+                        <input type ="text"id="fname" >
+                        <br>
+                        <label for=""> last name</label>
+                        <br>
+                        <input type ="text"id="lname" >
+                        <br>
+                        <label for=""> email</label>
+                        <br>
+                        <input type ="email"name="@gmail" id="email" >
+                        <br>
+                        <label for=""> password</label>
+                        <br>
+                        <input type ="text" name ="name" id="pass">
+                        <br>
+                        <label for="">confirm  password</label>
+                        <br>
+                        <input type ="text" name ="name" id="pass">
+                        <br>
+                        <label for="">gender</label>
+                        <br>
+                        <input type="radio" name="gender" value="male"> male
+                        <input type="radio" name="gender" value="female"> female
+                        <input type="radio" name="gender" value="other"> other
+                        <br><br>
+                        <input type="submit" value="sign in" id="sign-in">
+
+
+                    </form>
+        
+                </div>
+            </div>
+</body>
+</html>
